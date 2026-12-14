@@ -1,0 +1,91 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    margin: 0;
+    padding: 30px;
+}
+
+.game-container {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+.instructions {
+    background-color: #f7f7f7;
+    padding: 15px;
+    margin-bottom: 25px;
+    text-align: left;
+    border-radius: 8px;
+}
+
+.guess-section {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 80%;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #111;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+.feedback-section,
+.history-section {
+    background-color: #fafafa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+#feedback {
+    font-weight: bold;
+}
+
+#guessHistory {
+    color: #555;
+    line-height: 1.8;
+}
+
+.status-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+#restartButton {
+    background-color: white;
+    color: #111;
+    border: 1px solid #111;
+}
