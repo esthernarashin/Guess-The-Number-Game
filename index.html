@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>GUESS THE NUMBER</h1>
+        <p>Find the secret 3-digit number!</p>
+
+        <div class="instructions">
+            <h2>How to Play</h2>
+            <p>Guess a 3-digit number using different digits from 1 to 9.</p>
+            <p>+ = Correct digit and position</p>
+            <p>- = Correct digit, wrong position</p>
+            <p>0 = No matching digits</p>
+            <p>Each player has 7 guesses.</p>
+        </div>
+
+        <div class="guess-section">
+
+            <label id="guessLabel">Enter Your Guess</label>
+
+            <input
+                type="text"
+                id="guessInput"
+                placeholder="Enter a 3-digit number"
+            >
+
+            <p id="inputHelp">
+                Enter 3 different digits from 1 to 9.
+            </p>
+
+            <button id="submitButton">SUBMIT GUESS</button>
+
+        </div>
+
+        <div class="feedback-section">
+            <h2>Feedback</h2>
+            <p id="feedback">Enter your first guess!</p>
+        </div>
+
+        <div class="history-section">
+            <h2>Guess History</h2>
+            <div id="guessHistory">No guesses yet.</div>
+        </div>
+
+        <div class="status-section">
+            <p>Guesses: <b id="guessCount">0</b></p>
+            <p id="gameStatus">Your turn</p>
+        </div>
+
+        <button id="restartButton">RESTART GAME</button>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
